@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VELORA | عطر</title>
+<meta name="claude:search" content="نمونه وب‌سایت لوکس فارسی برای برند عطر فرضی VELORA با رنگ‌های مشکی، طلایی و کرم. بطری سه‌بعدی با چرخش سینمایی، باز شدن در عطر با اسکرول، مایع طلایی موجی و ذرات معلق، سه محصول با انیمیشن تعاملی و سبد خرید ساده.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Vazirmatn:wght@400;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#efe6d2;--ink:#14110d;--gold:#8a6a2c;--panel:#e2d6bb;--muted:#5c5242;box-sizing:border-box;padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0a09;--ink:#efe6d2;--gold:#c9a45c;--panel:#171512;--muted:#a89d86;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b0a09;--ink:#efe6d2;--gold:#c9a45c;--panel:#171512;--muted:#a89d86;color-scheme:dark}
+html{scroll-padding-top:4.5rem;overflow-x:hidden;overflow-x:clip;overscroll-behavior-x:none;touch-action:pan-y}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Vazirmatn",Tahoma,sans-serif;line-height:1.9;max-width:100%}
+.latin{font-family:"Cormorant Garamond",Georgia,serif;letter-spacing:.3em}
+.nav{position:fixed;inset:0 0 auto 0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:calc(env(safe-area-inset-top,0px) + .7rem) 6vw .7rem;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid color-mix(in srgb,var(--gold) 25%,transparent)}
+.nav b{font-size:1.25rem;font-weight:500}
+.nav nav{display:flex;gap:1.6rem;align-items:center}
+.nav a{color:var(--ink);text-decoration:none}
+.nav a:focus-visible,.btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.cartn{color:var(--gold);display:inline-block}
+.scene{height:420vh}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+#gl{touch-action:pan-y;position:absolute;inset:0;width:100%;height:100%;display:block}
+.caps{position:absolute;right:8vw;bottom:11vh;width:min(26rem,84vw);min-height:7.5rem}
+.cap{position:absolute;inset:0;opacity:0;transition:opacity .5s;padding:.6rem 1rem;background:color-mix(in srgb,var(--bg) 72%,transparent)}
+.cap.on{opacity:1}
+.cap h2{margin:0;font-size:clamp(1.5rem,3.6vw,2.4rem);font-weight:800}
+.cap p{margin:0;color:var(--muted)}
+.fb{display:none;position:absolute;inset:0;place-items:center;color:var(--muted);text-align:center;padding:2rem}
+.sec{padding:16vh 8vw;position:relative}
+.sec h2{font-size:clamp(1.8rem,4vw,2.8rem);margin:0 0 1rem;font-weight:800}
+.ghost{position:absolute;inset-inline:0;top:6vh;font-size:clamp(5rem,22vw,16rem);line-height:1;white-space:nowrap;color:transparent;-webkit-text-stroke:1px var(--gold);opacity:.4;pointer-events:none}
+.story{overflow:hidden;overflow:clip}
+.story p{max-width:34rem;color:var(--muted);font-size:1.1rem;position:relative}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:2rem;margin-top:2rem}
+.card{border:1px solid var(--gold);background:var(--panel);padding:1.5rem;transform-style:preserve-3d;transition:transform .25s}
+.card svg{display:block;margin:0 auto 1rem;width:110px;height:auto;transform:translateZ(50px);filter:drop-shadow(0 18px 14px rgba(0,0,0,.35))}
+.card h3{margin:0;font-size:1.4rem}
+.card p{margin:.2rem 0 1rem;color:var(--muted)}
+.sz{display:flex;gap:.4rem;margin:0 0 .9rem}.sz button{font:inherit;font-size:.85rem;padding:.25rem .7rem;border:1px solid var(--gold);background:transparent;color:var(--ink);cursor:pointer}.sz button[aria-pressed=true]{background:var(--gold);color:var(--bg)}.sz button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.card .pr{color:var(--gold);font-weight:800}
+.btn{font:inherit;background:var(--gold);color:var(--bg);border:0;padding:.65rem 1.3rem;cursor:pointer;transition:transform .2s,filter .2s;border-radius:2px}.btn:hover{filter:brightness(1.08);transform:translateY(-2px)}.btn:active{transform:translateY(0)}.btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}.cart-actions{display:flex;align-items:center;gap:.45rem;direction:ltr}.mini{width:2rem;height:2rem;border:1px solid var(--gold);background:transparent;color:var(--ink);font:inherit;cursor:pointer}.mini:hover{background:var(--gold);color:var(--bg)}.empty{color:var(--muted);padding:1rem 0}
+.row{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px dotted var(--muted)}
+#cart{max-width:36rem;border:1px solid var(--gold);padding:1.2rem 1.4rem;background:linear-gradient(160deg,color-mix(in srgb,var(--gold) 14%,var(--panel)),var(--panel));box-shadow:0 24px 50px -28px rgba(0,0,0,.6)}
+.ship{margin:.2rem 0 1rem;font-size:.92rem;color:var(--muted)}
+.bar{height:4px;margin-top:.5rem;background:color-mix(in srgb,var(--gold) 25%,transparent);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--gold);transform-origin:right;transition:transform .5s}
+.gift{display:flex;gap:.6rem;align-items:center;padding:.8rem 0;cursor:pointer}.gift input{accent-color:var(--gold)}
+.bump{animation:bump .4s}@keyframes bump{40%{transform:scale(1.6)}}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}.bump{animation:none}}
+.msg{color:var(--gold);min-height:1.9em}
+footer{padding:0 8vw 8vh;color:var(--muted)}
+@media (max-width:700px){.nav{padding-inline:5vw}.nav nav{gap:.8rem;font-size:.88rem}.nav nav a.l{display:none}.caps{right:5vw;bottom:8vh}.sec{padding:13vh 6vw}.grid{grid-template-columns:1fr;gap:1.2rem}.card{padding:1.25rem}.scene{height:340vh}}
+@media (prefers-reduced-motion:reduce){.cap,.card{transition:none}}
+</style>
+</head>
+<body>
+<header class="nav">
+  <b class="latin">VELORA</b>
+  <nav><a class="l" href="#story">برند</a><a class="l" href="#collection">مجموعه</a><a href="#shop">سبد خرید <span class="cartn" id="cn">۰</span></a></nav>
+</header>
+
+<div class="scene" id="scene">
+  <div class="stage">
+    <canvas id="gl" role="img" aria-label="بطری عطر سه‌بعدی که با اسکرول می‌چرخد و باز می‌شود"></canvas>
+    <div class="fb" id="fb">مرورگر شما از گرافیک سه‌بعدی پشتیبانی نمی‌کند.</div>
+    <div class="caps" aria-live="polite">
+      <div class="cap on"><h2>ولورا</h2><p>عطری برای لحظه‌هایی که آرومن.</p></div>
+      <div class="cap"><h2>در رو باز کن</h2><p>با هر اسکرول یه لایه‌ی تازه.</p></div>
+      <div class="cap"><h2>نت سر</h2><p>با هر فشار؛ برگاموت و هل، تازه و روشن.</p></div>
+      <div class="cap"><h2>نت قلب و پایه</h2><p>گل‌سرخ، عود و مشک؛ عمیق و ماندگار.</p></div>
+    </div>
+  </div>
+</div>
+
+<section class="sec story" id="story">
+  <div class="ghost latin" data-par="0.25" aria-hidden="true">VELORA VELORA</div>
+  <h2>برندی که بلند حرف نمی‌زنه</h2>
+  <p>ولورا از این ایده شروع شد که عطر خوب باید آروم وارد اتاق بشه و دیر بره. هر ترکیب با تعداد کمی ماده‌ی اولیه ساخته می‌شه تا هیچ نتی گم نشه.</p>
+</section>
+
+<section class="sec" id="collection">
+  <h2>مجموعه</h2>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="sec" id="shop">
+  <h2>سبد خرید</h2>
+  <div id="cart"></div>
+  <p class="msg" id="msg" aria-live="polite"></p>
+</section>
+<footer><p>VELORA — هنرِ ماندگارِ رایحه</p><p>این وب‌سایت یک پروژه‌ی نمونه‌کار است؛ برند، محصولات و قیمت‌ها فرضی‌اند و پرداخت یا ثبت سفارش واقعی انجام نمی‌شود.</p></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+  var still=false;try{still=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+  var fa=function(n){return n.toLocaleString('fa-IR')};
+  /* products and cart */
+  var P=[{n:'نوآر',t:'عود، مشک، وانیل',pr:[1400000,2300000,4200000],c:'#1b1713',a:'#c9a45c',s:0},
+         {n:'اورور',t:'گل‌سرخ، زعفران، صندل',pr:[1250000,2050000,3800000],c:'#e8d9b8',a:'#8a6a2c',s:1},
+         {n:'بروم',t:'برگاموت، هل، چای سفید',pr:[1100000,1850000,3400000],c:'#cdbf9d',a:'#c9a45c',s:2}];
+  function bottle(d){
+    var f='fill="'+d.c+'" stroke="'+d.a+'" stroke-width="2"',g='fill="'+d.a+'"',b;
+    if(d.s===0)b='<rect x="25" y="60" width="70" height="120" rx="6" '+f+'/><rect x="48" y="38" width="24" height="22" '+g+'/><rect x="44" y="14" width="32" height="26" rx="3" '+g+'/>';
+    else if(d.s===1)b='<circle cx="60" cy="130" r="52" '+f+'/><rect x="50" y="42" width="20" height="36" '+g+'/><rect x="45" y="14" width="30" height="30" rx="15" '+g+'/>';
+    else b='<rect x="38" y="52" width="44" height="130" rx="22" '+f+'/><rect x="52" y="34" width="16" height="20" '+g+'/><rect x="48" y="10" width="24" height="26" rx="2" '+g+'/>';
+    return '<svg viewBox="0 0 120 200" aria-hidden="true">'+b+'</svg>';
+  }
+  var SZ=[10,20,100],gift=false,grid=document.getElementById('grid'),cart={},cn=document.getElementById('cn'),box=document.getElementById('cart'),msg=document.getElementById('msg');
+  P.forEach(function(d,i){
+    var c=document.createElement('article');c.className='card';
+    c.setAttribute('data-i',i);c.setAttribute('data-sz','2');
+    c.innerHTML=bottle(d)+'<h3>'+d.n+'</h3><p>'+d.t+'</p><div class="sz" role="group" aria-label="حجم">'+SZ.map(function(m,z){return '<button type="button" data-sz="'+z+'" aria-pressed="'+(z===2)+'">'+fa(m)+' میل</button>'}).join('')+'</div><div class="pr">'+fa(d.pr[2])+' تومان</div><br><button class="btn" type="button">افزودن به سبد</button>';
+    if(!still){
+      c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+        c.style.transform='perspective(700px) rotateY('+(x*18)+'deg) rotateX('+(-y*18)+'deg)'});
+      c.addEventListener('pointerleave',function(){c.style.transform=''});
+    }
+    grid.appendChild(c);
+  });
+  function show(){
+    var k=Object.keys(cart),n=0,tot=0,h='';
+    k.forEach(function(key){
+      var q=cart[key];if(!q)return;
+      var a=key.split('-'),i=a[0],z=a[1],pr=P[i].pr[z];
+      n+=q;tot+=q*pr;
+      h+='<div class="row"><span>'+P[i].n+' '+fa(SZ[z])+' میل<small> × '+fa(q)+' · '+fa(pr)+' تومان</small></span><span class="cart-actions"><button class="mini" data-cart="minus" data-k="'+key+'" aria-label="کم کردن '+P[i].n+'">−</button><b>'+fa(q)+'</b><button class="mini" data-cart="plus" data-k="'+key+'" aria-label="زیاد کردن '+P[i].n+'">+</button><button class="mini" data-cart="remove" data-k="'+key+'" aria-label="حذف '+P[i].n+' از سبد">×</button></span></div>';
+    });
+    cn.textContent=fa(n);
+    var FREE=8000000,GF=200000,pay=tot+(gift?GF:0);
+    box.innerHTML=n?'<div class="ship">'+(tot>=FREE?'ارسال رایگان برای سفارش شما فعال شد.':'تا ارسال رایگان '+fa(FREE-tot)+' تومان مونده.')+'<div class="bar"><i style="transform:scaleX('+Math.min(1,tot/FREE)+')"></i></div></div>'+h+'<label class="gift"><input type="checkbox" id="gf"'+(gift?' checked':'')+'> بسته‌بندی هدیه با کارت دست‌نویس (+'+fa(GF)+' تومان)</label><div class="row"><b>جمع کل</b><b>'+fa(pay)+' تومان</b></div><br><button class="btn" id="co">ادامه سفارش</button>':'<p class="empty">سبدت خالیه. از مجموعه یه عطر اضافه کن.</p>';
+    cn.classList.remove('bump');void cn.offsetWidth;cn.classList.add('bump');
+  }
+  grid.addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;
+    var c=b.closest('.card'),i=c.getAttribute('data-i');
+    if(b.hasAttribute('data-sz')){
+      var z=b.getAttribute('data-sz');c.setAttribute('data-sz',z);
+      c.querySelectorAll('.sz button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+      c.querySelector('.pr').textContent=fa(P[i].pr[z])+' تومان';return;
+    }
+    var sz=c.getAttribute('data-sz'),key=i+'-'+sz;
+    cart[key]=(cart[key]||0)+1;
+    msg.textContent=P[i].n+' '+fa(SZ[sz])+' میل به سبد اضافه شد.';show();
+  });
+  box.addEventListener('click',function(e){
+    if(e.target.id==='co'){msg.textContent='این نسخه نمایشی است؛ پرداخت و ثبت سفارش واقعی فعال نیست.';return}
+    var b=e.target.closest('button[data-cart]');if(!b)return;
+    var key=b.getAttribute('data-k'),action=b.getAttribute('data-cart');
+    if(action==='plus')cart[key]=(cart[key]||0)+1;
+    if(action==='minus')cart[key]=Math.max(0,(cart[key]||0)-1);
+    if(action==='remove')cart[key]=0;
+    if(!cart[key])delete cart[key];
+    msg.textContent=action==='remove'?'محصول از سبد حذف شد.':'سبد خرید به‌روزرسانی شد.';
+    show();
+  });
+  box.addEventListener('change',function(e){if(e.target.id==='gf'){gift=e.target.checked;show()}});
+  show();
+
+  /* parallax */
+  var par=document.querySelectorAll('[data-par]');
+  function parallax(){par.forEach(function(el){var r=el.parentNode.getBoundingClientRect();
+    if(r.bottom<0||r.top>innerHeight)return;
+    var x=Math.max(-120,Math.min(120,r.top*parseFloat(el.getAttribute('data-par'))*.3));
+    el.style.transform='translate3d('+x+'px,0,0)'})}
+
+  /* 3D */
+  var scene=document.getElementById('scene'),cv=document.getElementById('gl'),fb=document.getElementById('fb'),caps=document.querySelectorAll('.cap');
+  if(!window.THREE){fb.style.display='grid';return}
+  var R;try{R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true})}catch(e){fb.style.display='grid';return}
+  R.setPixelRatio(Math.min(devicePixelRatio||1,1.75));
+  var S=new THREE.Scene(),cam=new THREE.PerspectiveCamera(32,1,.1,60);
+  S.add(new THREE.AmbientLight(0xffffff,.55));
+  var kl=new THREE.DirectionalLight(0xffffff,1);kl.position.set(3,6,5);S.add(kl);
+  var gl=new THREE.PointLight(0xc9a45c,1.2,30);gl.position.set(-4,3,3);S.add(gl);
+  var GOLD=0xc9a45c,B=new THREE.Group();
+  var glass=new THREE.Mesh(new THREE.BoxGeometry(1.5,2.2,.8),new THREE.MeshPhysicalMaterial({color:0xfff2d6,transparent:true,opacity:.3,roughness:.05,clearcoat:1}));glass.renderOrder=2;
+  var edge=new THREE.LineSegments(new THREE.EdgesGeometry(glass.geometry),new THREE.LineBasicMaterial({color:GOLD,transparent:true,opacity:.55}));
+  var base=new THREE.Mesh(new THREE.BoxGeometry(1.62,.22,.9),new THREE.MeshPhysicalMaterial({color:0xfff2d6,transparent:true,opacity:.5,roughness:.05,clearcoat:1}));base.position.y=-1.1;
+  var ring=new THREE.Mesh(new THREE.CylinderGeometry(.3,.3,.08,40),new THREE.MeshStandardMaterial({color:GOLD,metalness:.7,roughness:.2}));ring.position.y=1.43;
+  var pump=new THREE.Group(),pmat=new THREE.MeshStandardMaterial({color:GOLD,metalness:.7,roughness:.2});
+  var pbody=new THREE.Mesh(new THREE.CylinderGeometry(.14,.16,.24,32),pmat),pnoz=new THREE.Mesh(new THREE.CylinderGeometry(.035,.035,.2,16),pmat);
+  pnoz.rotation.z=Math.PI/2;pnoz.position.set(.14,.06,0);pump.add(pbody,pnoz);pump.position.y=1.55;
+  var bl=new THREE.PointLight(0xffe2a8,1.4,20);bl.position.set(2.5,3,-3);S.add(bl);
+  var liq=new THREE.Mesh(new THREE.BoxGeometry(1.38,1.9,.68),new THREE.MeshStandardMaterial({color:0xb9852f,emissive:0x3a2608,roughness:.3}));
+  var neck=new THREE.Mesh(new THREE.CylinderGeometry(.22,.22,.3,32),new THREE.MeshStandardMaterial({color:GOLD,metalness:.6,roughness:.3}));neck.position.y=1.25;
+  var cap=new THREE.Mesh(new THREE.CylinderGeometry(.34,.34,.7,40),new THREE.MeshStandardMaterial({color:GOLD,metalness:.6,roughness:.28}));cap.position.y=1.7;
+  var lc=document.createElement('canvas');lc.width=512;lc.height=128;var lx=lc.getContext('2d');
+  lx.fillStyle='#c9a45c';lx.font='60px "Cormorant Garamond",Georgia,serif';lx.textAlign='center';lx.textBaseline='middle';lx.fillText('V E L O R A',256,64);
+  var lab=new THREE.Mesh(new THREE.PlaneGeometry(1.1,.28),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(lc),transparent:true}));lab.position.z=.405;
+  B.add(liq,glass,edge,base,neck,ring,pump,cap,lab);S.add(B);
+
+
+  var N=360,pp=new Float32Array(N*3),pc=new Float32Array(N*3),pv=new Float32Array(N),cols=[[.79,.64,.36],[.94,.9,.82],[.72,.52,.18]];
+  for(var i=0;i<N;i++){pp[i*3]=(Math.random()-.5)*9;pp[i*3+1]=Math.random()*6-1.2;pp[i*3+2]=(Math.random()-.5)*4;pv[i]=.004+Math.random()*.01;
+    var c=cols[i%3];pc[i*3]=c[0];pc[i*3+1]=c[1];pc[i*3+2]=c[2]}
+  var pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(pp,3));pg.setAttribute('color',new THREE.BufferAttribute(pc,3));
+  var sc=document.createElement('canvas');sc.width=sc.height=64;var sx=sc.getContext('2d'),gr=sx.createRadialGradient(32,32,0,32,32,32);
+  gr.addColorStop(0,'rgba(255,255,255,1)');gr.addColorStop(1,'rgba(255,255,255,0)');sx.fillStyle=gr;sx.fillRect(0,0,64,64);
+  var pm=new THREE.PointsMaterial({size:.16,map:new THREE.CanvasTexture(sc),vertexColors:true,transparent:true,opacity:0,depthWrite:false,blending:THREE.AdditiveBlending});
+  S.add(new THREE.Points(pg,pm));
+  var M=1100,xp=new Float32Array(M*3),xc=new Float32Array(M*3),xv=new Float32Array(M*3),xl=new Float32Array(M),xi=0;
+  for(var q=0;q<M;q++)xp[q*3+1]=-99;
+  var xg=new THREE.BufferGeometry();xg.setAttribute('position',new THREE.BufferAttribute(xp,3));xg.setAttribute('color',new THREE.BufferAttribute(xc,3));
+  S.add(new THREE.Points(xg,new THREE.PointsMaterial({size:.1,map:pm.map,vertexColors:true,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending})));
+  function spray(a){
+    var n=a,q,k,sd;
+    for(k=0;k<n;k++){q=xi;xi=(xi+1)%M;sd=.025+Math.random()*.045;
+      xp[q*3]=.26;xp[q*3+1]=1.61-.1*lastD;xp[q*3+2]=0;
+      xv[q*3]=sd*(.9+Math.random()*.3);xv[q*3+1]=sd*(Math.random()-.25)*.8;xv[q*3+2]=sd*(Math.random()-.5)*.9;xl[q]=1}
+    for(q=0;q<M;q++){
+      if(xl[q]>0){xp[q*3]+=xv[q*3];xp[q*3+1]+=xv[q*3+1];xp[q*3+2]+=xv[q*3+2];
+        xv[q*3]*=.972;xv[q*3+1]=xv[q*3+1]*.972-.0004;xv[q*3+2]*=.972;xl[q]-=.014;
+        var cc=cols[q%3],f=Math.max(xl[q],0);xc[q*3]=cc[0]*f;xc[q*3+1]=cc[1]*f;xc[q*3+2]=cc[2]*f}
+      else{xp[q*3+1]=-99;xc[q*3]=xc[q*3+1]=xc[q*3+2]=0}}
+    xg.attributes.position.needsUpdate=true;xg.attributes.color.needsUpdate=true}
+
+  var narrow=false;
+  function size(){var w=cv.clientWidth,h=cv.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;narrow=w/h<.8;cam.updateProjectionMatrix()}
+  function cl(x){return Math.min(Math.max(x,0),1)}
+  var tg=0,cur=0;
+  var inV=true,lastD=0;function read(){var r=scene.getBoundingClientRect();inV=r.bottom>-200&&r.top<innerHeight+200;tg=cl(-r.top/(r.height-innerHeight))}
+  function draw(p,t){
+    var op=cl((p-.22)/.2),rv=cl((p-.4)/.3);
+    var ro=cl(p/.42);ro=ro*ro*(3-2*ro);B.rotation.y=-.6+ro*(Math.PI*2+.6);
+    cap.position.set(op*1.4,1.7+op*1.6,0);cap.rotation.z=-op*.6;
+    var ph=cl((p-.45)/.5)*3,fr=ph%1,dp=(p<.45||p>.95)?0:(fr<.3?fr/.3:1-(fr-.3)/.7);
+    pump.position.y=1.55-.1*dp;
+    var em=dp>lastD?Math.round((dp-lastD)*(narrow?45:70)):0;lastD=dp;
+    spray(em);
+    liq.scale.y=1-.18*rv;liq.position.y=-.95+.95*liq.scale.y;
+    pm.opacity=.12+.5*rv;
+    for(var i=0;i<N;i++){pp[i*3+1]+=pv[i];pp[i*3]+=Math.sin(t+i)*.002;if(pp[i*3+1]>4.8)pp[i*3+1]=-1.2}
+    pg.attributes.position.needsUpdate=true;
+    var z=(narrow?15:8.5)*(1+p*.2);cam.position.set(0,.6+p*.9,z);cam.lookAt(0,.9+p*.6,0);
+    var k=p<.2?0:p<.4?1:p<.7?2:3;
+    for(var j=0;j<caps.length;j++)caps[j].classList.toggle('on',j===k);
+    R.render(S,cam);
+  }
+  var lw=cv.clientWidth;addEventListener('resize',function(){if(cv.clientWidth===lw)return;lw=cv.clientWidth;size();draw(cur,0)});
+  size();read();
+  if(still){cur=1;draw(1,1);addEventListener('scroll',function(){read();cur=tg;draw(cur,1)},{passive:true});return}
+  addEventListener('scroll',read,{passive:true});
+  (function loop(now){cur+=(tg-cur)*.1;if(inV)draw(cur,now/1000);parallax();requestAnimationFrame(loop)})(0);
+})();
+</script>
+</body>
+</html>
